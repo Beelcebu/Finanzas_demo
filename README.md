@@ -130,11 +130,6 @@ La aplicación utiliza SQLite con las siguientes tablas:
 
 La base de datos se crea automáticamente al iniciar el servidor backend por primera vez.
 
-## Credenciales de Prueba
-
-Para probar la aplicación, puedes registrarte o usar:
-- **Email:** josuzamoranoi@gmail.com
-- **Contraseña:** 123456
 
 ## Funcionalidades Principales
 
@@ -154,3 +149,6 @@ El proyecto está configurado con:
 - **ESLint** para linting de código
 - **Tailwind CSS** para estilos responsivos
 
+## Errores conocidos
+
+- Cors esta configurado para funcionar en los puertos descritos en **Acceder a la aplicación** si no se usan puede ser que no se logre logear.
